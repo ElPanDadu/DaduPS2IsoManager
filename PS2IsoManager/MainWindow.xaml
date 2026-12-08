@@ -4,7 +4,7 @@
         xmlns:vm="clr-namespace:PS2IsoManager.ViewModels"
         xmlns:views="clr-namespace:PS2IsoManager.Views"
         xmlns:converters="clr-namespace:PS2IsoManager.Converters"
-        Title="PS2 ISO Manager"
+        Title="DaduPS2IsoManager"
         Icon="pack://application:,,,/PS2IsoManager;component/app-icon.ico"
         Width="1100" Height="700"
         MinWidth="800" MinHeight="500"
@@ -58,7 +58,7 @@
                                 </RadialGradientBrush>
                             </Ellipse.Fill>
                         </Ellipse>
-                        <TextBlock Text="PS2 ISO Manager" VerticalAlignment="Center"
+                        <TextBlock Text="DaduPS2IsoManager" VerticalAlignment="Center"
                                    FontSize="14" FontWeight="SemiBold" Foreground="{DynamicResource TextBrush}"/>
                     </StackPanel>
 

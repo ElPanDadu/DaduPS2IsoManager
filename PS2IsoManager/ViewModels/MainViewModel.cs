@@ -267,7 +267,8 @@ public class MainViewModel : ViewModelBase, IDisposable
             if (!hitPct.HasValue)
                 return "CACHE: READY";
             double maxDiskMs = _latestRawSnapshot.MaxDiskReadMicroseconds / 1000.0;
-            return $"CACHE: {hitPct.Value:F0}% ({maxDiskMs:F1}ms)";
+            return string.Create(System.Globalization.CultureInfo.InvariantCulture,
+                $"CACHE: {hitPct.Value:F0}% ({maxDiskMs:F1}ms)");
         }
     }
 

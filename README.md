@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="#screenshot">Screenshot</a> &bull;
   <a href="#features">Features</a> &bull;
   <a href="#udpfs-lan-server">UDPFS LAN Server</a> &bull;
   <a href="#installation">Installation</a> &bull;
@@ -22,6 +23,12 @@
 **DaduPS2IsoManager** (by **ElPanDadu**) is a modern `.NET 8` WPF desktop application for managing PlayStation 2 game libraries and streaming full ISOs directly to a real PlayStation 2 over Ethernet with **zero credentials, zero Samba/SMB headaches, and stutter-free FMV cutscenes**.
 
 It is designed as the official PC companion to **[DaduPS2Launcher (DPL)](https://github.com/ElPanDadu/DaduPs2Launcher)**, while remaining 100% compatible with OPL / USBExtreme USB drives.
+
+## Screenshot
+
+<p align="center">
+  <img src="images/main-window-new.png" alt="DaduPS2IsoManager — Main Window with Live UDPFS Telemetry Monitor" width="920" style="border-radius: 8px;"/>
+</p>
 
 ## Features
 
